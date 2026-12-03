@@ -1,0 +1,1 @@
+{"name":"tamaigotchi-alpha","version":"0.1.0","private":true,"type":"module","scripts":{"test":"node --test","dev":"vite","build":"vite build"},"dependencies":{"three":"0.180.0"},"devDependencies":{"vite":"7.2.2"}}
